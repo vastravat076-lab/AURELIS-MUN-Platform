@@ -115,7 +115,13 @@
       color: #d7dee7;
       font-size: clamp(17px, 2vw, 20px);
     }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 34px; }
+    .hero-actions {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      gap: 14px;
+      margin-top: 34px;
+    }
     .button {
       display: inline-flex;
       align-items: center;
@@ -135,6 +141,12 @@
     .button-primary { background: var(--gold); color: var(--navy); }
     .button-secondary { background: transparent; color: var(--gold-light); }
     .button-secondary:hover { background: rgba(197,166,106,.1); }
+    .hero-action {
+      min-width: 238px;
+      min-height: 58px;
+      font-size: 14px;
+      white-space: nowrap;
+    }
 
     .hero-card {
       padding: 34px;
@@ -289,11 +301,13 @@
       .tech-grid { grid-template-columns: 1fr 1fr; }
       .preview-frame { height: 620px; }
       .footer-inner { display: block; }
+      .hero-actions { flex-wrap: wrap; }
+      .hero-action { min-width: 0; flex: 1 1 240px; }
     }
 
     @media (max-width: 520px) {
       .container { width: min(100% - 28px, 1180px); }
-      h1 { font-size: 46px; }
+      h1 { font-size: 36px; }
       .hero-actions .button { width: 100%; }
       .stats { grid-template-columns: 1fr; }
       .preview-bar { align-items: flex-start; }
@@ -324,11 +338,11 @@
       <div class="container hero-grid">
         <div class="hero-copy">
           <span class="eyebrow">Portfolio Project · IT &amp; Design</span>
-          <h1>Diplomacy in dialogue.<br><em>Progress in action.</em></h1>
+          <h1>AURELIS MUN 2027 —<br><em>Delegate Hub</em></h1>
           <p>A complete Model United Nations management platform connecting delegates, Secretariat teams and administrators through a shared Supabase backend.</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#preview">Explore the Website</a>
-            <a class="button button-secondary" href="https://github.com/vastravat076-lab/AURELIS-MUN-Platform">View on GitHub</a>
+            <a class="button button-primary hero-action" href="https://vastravat076-lab.github.io/AURELIS-MUN-Platform/Downloads/AURELIS-Delegate-Hub/web/index.html" target="_blank" rel="noopener">OPEN LIVE WEBSITE</a>
+            <a class="button button-secondary hero-action" href="https://github.com/vastravat076-lab/AURELIS-MUN-Platform/releases/latest/download/AURELIS-MUN-2027-v1.0.apk" download>DOWNLOAD ANDROID APP</a>
           </div>
         </div>
         <aside class="hero-card" aria-label="Project overview">
