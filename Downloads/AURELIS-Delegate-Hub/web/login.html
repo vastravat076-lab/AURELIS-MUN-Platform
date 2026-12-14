@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101f35">
+    <title>AURELIS | Sign In</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <main class="login-container">
+        <div class="login-card">
+            <div class="brand-mark">A</div>
+
+            <p class="eyebrow">AURELIS MODEL UNITED NATIONS 2027</p>
+            <h1>Welcome <em>back.</em></h1>
+            <p class="subtitle">
+                Sign in to access your conference workspace.
+            </p>
+
+            <form id="loginForm">
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    autocomplete="username"
+                    required
+                >
+
+                <label for="password">Password</label>
+                <input
+                    type="password"
+                    id="password"
+                    placeholder="Enter your password"
+                    autocomplete="current-password"
+                    required
+                >
+
+                <button type="submit" id="loginButton">
+                    Sign In
+                </button>
+
+                <p id="loginMessage" role="alert"></p>
+
+                <div class="login-links" style="margin-top: 16px; text-align: center; font-size: 12px;">
+                    <a href="#forgot-password" class="forgot-link" style="color: #c5a66a; text-decoration: underline;">Forgot password?</a>
+                    <span style="color: #aeb9c8; margin: 0 8px;">|</span>
+                    <a href="index.html#register" class="register-link" style="color: #c5a66a; text-decoration: underline;">Create an account</a>
+                </div>
+            </form>
+
+            <p class="login-footer">
+                Access is provided by the AURELIS Secretariat.
+            </p>
+        </div>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.local.js" defer></script>
+    <script src="supabase-config.js" defer></script>
+    <script src="login.js" defer></script>
+
+</body>
+</html>

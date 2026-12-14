@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101f35">
+  <title>AURELIS | Delegate Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="delegate-hub.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="#">
+        <span class="brand-mark">A</span>
+        <span><strong>AURELIS</strong><small>DELEGATE HUB</small></span>
+      </a>
+
+      <div class="nav-label">WORKSPACE</div>
+    <nav class="side-nav">
+    <button class="nav-link active" data-page="home">⌂ <span>Dashboard</span></button>
+    <button class="nav-link" data-page="committees">▤ <span>Committees</span></button>
+    <button class="nav-link" data-page="schedule">◷ <span>Schedule</span></button>
+    <button class="nav-link" data-page="resources">▧ <span>Resources</span></button>
+    <button class="nav-link" data-page="announcements">◇ <span>Announcements</span></button>
+    <button class="nav-link" data-page="profile">♙ <span>Profile</span></button>
+</nav>
+
+      <div class="sidebar-bottom">
+        <div class="demo-note">AUTHENTICATED ACCOUNT<br><span>Live delegate session</span></div>
+        <div class="profile-mini">
+          <div class="avatar">D</div>
+          <div><strong>Delegate Account</strong><small id="sidebarAccountStatus">Loading...</small></div>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-content">
+      <header class="topbar">
+        <div>
+          <span class="eyebrow">AURELIS MODEL UNITED NATIONS 2027</span>
+          <div class="topbar-title">Delegate Workspace</div>
+        </div>
+        <div class="topbar-right">
+          <span class="demo-pill">LIVE ACCOUNT</span>
+          <button type="button" id="logoutButton" class="text-button">Sign out</button>
+          <div class="avatar">D</div>
+        </div>
+      </header>
+
+      <section class="page-content" id="home">
+        <div class="welcome">
+          <div class="welcome-copy">
+            <span class="eyebrow gold">YOUR DIPLOMATIC JOURNEY BEGINS HERE</span>
+            <h1>Welcome,<br><em>Delegate.</em></h1>
+            <p>Your space to prepare, collaborate and make your voice count.</p>
+            <button class="primary-button" data-go="committees">Explore committees <span>→</span></button>
+          </div>
+          <div class="welcome-image">
+            <img src="assets/hero-hall.jpg" alt="International conference hall">
+            <div class="image-caption">DIPLOMACY IN DIALOGUE. PROGRESS IN ACTION.</div>
+          </div>
+        </div>
+
+        <div class="section-heading">
+          <div><span class="eyebrow">YOUR CONFERENCE</span><h2>At a glance</h2></div>
+          <span class="muted">Live delegate data</span>
+        </div>
+
+        <div class="stats-grid">
+          <article class="stat-card"><span>YOUR COMMITTEE</span><strong>UNHRC</strong><small>Demo assignment</small></article>
+          <article class="stat-card"><span>CONFERENCE DAYS</span><strong>02</strong><small>Illustrative schedule</small></article>
+          <article class="stat-card"><span>RESOURCES</span><strong>06</strong><small>Sample materials</small></article>
+        </div>
+
+        <div class="content-grid">
+          <section class="panel">
+            <div class="panel-heading"><div><span class="eyebrow">DON'T MISS OUT</span><h2>Upcoming sessions</h2></div><button class="text-button" data-go="schedule">Full schedule →</button></div>
+            <div class="session">
+              <div class="date-box"><strong>15</strong><span>AUG</span></div>
+              <div class="session-info"><strong>Opening Ceremony</strong><span>Inaugural session · Main Hall</span></div>
+              <span class="session-tag">DAY 01</span>
+            </div>
+            <div class="session">
+              <div class="date-box"><strong>15</strong><span>AUG</span></div>
+              <div class="session-info"><strong>Committee Session I</strong><span>General debate · Committee rooms</span></div>
+              <span class="session-tag">DAY 01</span>
+            </div>
+            <div class="session">
+              <div class="date-box"><strong>16</strong><span>AUG</span></div>
+              <div class="session-info"><strong>Closing Ceremony</strong><span>Closing address · Main Hall</span></div>
+              <span class="session-tag">DAY 02</span>
+            </div>
+          </section>
+
+          <section class="panel announcement-panel">
+            <div class="panel-heading"><div><span class="eyebrow">FROM THE SECRETARIAT</span><h2>Announcements</h2></div></div>
+            <div class="announcement">
+              <span class="announcement-dot"></span>
+              <div><strong>Welcome to AURELIS</strong><p>Explore this demo Delegate Hub and discover its features.</p><small>DEMO ANNOUNCEMENT</small></div>
+            </div>
+            <div class="announcement">
+              <span class="announcement-dot"></span>
+              <div><strong>Delegate preparation</strong><p>Sample resources will be available in the Resources section.</p><small>DEMO ANNOUNCEMENT</small></div>
+            </div>
+          </section>
+        </div>
+
+        <footer>© 2027 AURELIS MODEL UNITED NATIONS · PORTFOLIO DEMONSTRATION</footer>
+      </section>
+
+      <section class="committees-page" id="committees" hidden>
+        <div class="committee-header">
+          <span class="eyebrow">THE ART OF DIPLOMACY</span>
+          <h1>Explore <em>Committees.</em></h1>
+          <p>Discover your council, understand its mandate and prepare to make an impact.</p>
+          <input type="search" id="committeeSearch"
+            placeholder="Search committees..." aria-label="Search committees">
+        </div>
+
+        <div class="committee-filter">
+          <button class="filter-btn active" data-filter="all">All committees</button>
+          <button class="filter-btn" data-filter="General Assembly">General Assembly</button>
+          <button class="filter-btn" data-filter="Specialised Committee">Specialised Committees</button>
+          <button class="filter-btn" data-filter="Crisis Committee">Crisis Committees</button>
+          <button class="filter-btn" data-filter="International Organisation">International Organisations</button>
+        </div>
+
+        <div class="committee-grid" id="committeeGrid">
+
+          <article class="committee-card" data-category="un">
+            <img src="assets/about-chamber.jpg" alt="Security Council chamber">
+            <div class="committee-card-content">
+              <span class="committee-type">UNITED NATIONS</span>
+              <h2>UN Security Council</h2>
+              <p>Addressing threats to international peace, security and stability.</p>
+              <span class="committee-code">UNSC · ADVANCED</span>
+            </div>
+          </article>
+
+          <article class="committee-card" data-category="un">
+            <img src="assets/hero-hall.jpg" alt="United Nations conference">
+            <div class="committee-card-content">
+              <span class="committee-type">UNITED NATIONS</span>
+              <h2>Human Rights Council</h2>
+              <p>Promoting and protecting human rights across the world.</p>
+              <span class="committee-code">UNHRC · INTERMEDIATE</span>
+            </div>
+          </article>
+
+          <article class="committee-card" data-category="un">
+            <img src="assets/hero-hall.jpg" alt="General Assembly">
+            <div class="committee-card-content">
+              <span class="committee-type">UNITED NATIONS</span>
+              <h2>General Assembly</h2>
+              <p>Discussing global cooperation, development and international challenges.</p>
+              <span class="committee-code">UNGA · BEGINNER</span>
+            </div>
+          </article>
+
+          <article class="committee-card" data-category="india">
+            <img src="assets/about-chamber.jpg" alt="Parliamentary chamber">
+            <div class="committee-card-content">
+              <span class="committee-type">INDIAN PARLIAMENT</span>
+              <h2>All India Political Parties Meet</h2>
+              <p>Examining national policy through political debate and negotiation.</p>
+              <span class="committee-code">AIPPM · ADVANCED</span>
+            </div>
+          </article>
+
+          <article class="committee-card" data-category="india">
+            <img src="assets/about-chamber.jpg" alt="Parliament">
+            <div class="committee-card-content">
+              <span class="committee-type">INDIAN PARLIAMENT</span>
+              <h2>Lok Sabha</h2>
+              <p>Debating legislation, governance and matters of national importance.</p>
+              <span class="committee-code">LOK SABHA · INTERMEDIATE</span>
+            </div>
+          </article>
+
+          <article class="committee-card" data-category="special">
+            <img src="assets/hero-hall.jpg" alt="International diplomatic conference">
+            <div class="committee-card-content">
+              <span class="committee-type">SPECIAL COMMITTEE</span>
+              <h2>International Press</h2>
+              <p>Reporting committee proceedings through journalism and media coverage.</p>
+              <span class="committee-code">IP · ALL LEVELS</span>
+            </div>
+          </article>
+
+        </div>
+
+        <p class="committee-disclaimer">
+          Committee information is loaded from the conference database.
+        </p>
+      </section>
+      <section class="schedule-page" id="schedule" hidden>
+        <div class="schedule-header">
+          <span class="eyebrow">TWO DAYS OF DIPLOMACY</span>
+          <h1>The Conference <em>Schedule.</em></h1>
+          <p>Plan your sessions, follow the proceedings and make every moment count.</p>
+          <span class="schedule-demo">CONFERENCE PROGRAMME</span>
+        </div>
+
+        <div class="schedule-intro">
+          <div>
+            <span class="eyebrow">YOUR PROGRAMME</span>
+            <h2>Conference Timeline</h2>
+          </div>
+          <span class="schedule-location">Holy Public School · Illustrative venue</span>
+        </div>
+
+        <div class="day-tabs">
+          <button class="day-tab active" data-day="day1">
+            <span>DAY 01</span>
+            <strong>15 August</strong>
+            <small>Opening &amp; Debate</small>
+          </button>
+          <button class="day-tab" data-day="day2">
+            <span>DAY 02</span>
+            <strong>16 August</strong>
+            <small>Resolution &amp; Closing</small>
+          </button>
+        </div>
+
+        <div class="schedule-list" id="day1">
+          <div class="schedule-item">
+            <div class="schedule-time">09:00 AM</div>
+            <div class="timeline-dot"></div>
+            <div class="schedule-details">
+              <span class="schedule-category">INAUGURAL SESSION</span>
+              <h3>Opening Ceremony</h3>
+              <p>Welcome address and inaugural proceedings of AURELIS MUN.</p>
+              <span class="schedule-venue">⌖ Main Auditorium</span>
+            </div>
+            <span class="schedule-status">DAY 01</span>
+          </div>
+
+          <div class="schedule-item">
+            <div class="schedule-time">10:30 AM</div>
+            <div class="timeline-dot"></div>
+            <div class="schedule-details">
+              <span class="schedule-category">COMMITTEE PROCEEDINGS</span>
+              <h3>Committee Session I</h3>
+              <p>Roll call, agenda setting and commencement of formal debate.</p>
+              <span class="schedule-venue">⌖ Assigned Committee Rooms</span>
+            </div>
+            <span class="schedule-status">DAY 01</span>
+          </div>
+
+          <div class="schedule-item">
+            <div class="schedule-time">01:00 PM</div>
+            <div class="timeline-dot"></div>
+            <div class="schedule-details">
+              <span class="schedule-category">BREAK</span>
+              <h3>Lunch &amp; Networking</h3>
+              <p>An opportunity to connect with fellow delegates.</p>
+              <span class="schedule-venue">⌖ Dining Area</span>
+            </div>
+            <span class="schedule-status">DAY 01</span>
+          </div>
+
+          <div class="schedule-item">
+            <div class="schedule-time">02:00 PM</div>
+            <div class="timeline-dot"></div>
+            <div class="schedule-details">
+              <span class="schedule-category">COMMITTEE PROCEEDINGS</span>
+              <h3>Committee Session II</h3>
+              <p>Continuation of debate and development of working papers.</p>
+              <span class="schedule-venue">⌖ Assigned Committee Rooms</span>
+            </div>
+            <span class="schedule-status">DAY 01</span>
+          </div>
+        </div>
+
+        <div class="schedule-list" id="day2" hidden>
+          <div class="schedule-item">
+            <div class="schedule-time">09:00 AM</div>
+            <div class="timeline-dot"></div>
+            <div class="schedule-details">
+              <span class="schedule-category">COMMITTEE PROCEEDINGS</span>
+              <h3>Committee Session III</h3>
+              <p>Resumption of debate and draft resolution discussions.</p>
+              <span class="schedule-venue">⌖ Assigned Committee Rooms</span>
+            </div>
+            <span class="schedule-status">DAY 02</span>
+          </div>
+
+          <div class="schedule-item">
+            <div class="schedule-time">11:30 AM</div>
+            <div class="timeline-dot"></div>
+            <div class="schedule-details">
+              <span class="schedule-category">RESOLUTION</span>
+              <h3>Voting &amp; Final Proceedings</h3>
+              <p>Consideration of resolutions and final committee proceedings.</p>
+              <span class="schedule-venue">⌖ Assigned Committee Rooms</span>
+            </div>
+            <span class="schedule-status">DAY 02</span>
+          </div>
+
+          <div class="schedule-item">
+            <div class="schedule-time">02:00 PM</div>
+            <div class="timeline-dot"></div>
+            <div class="schedule-details">
+              <span class="schedule-category">VALEDICTORY SESSION</span>
+              <h3>Closing Ceremony</h3>
+              <p>Closing address, acknowledgements and conference conclusion.</p>
+              <span class="schedule-venue">⌖ Main Auditorium</span>
+            </div>
+            <span class="schedule-status">DAY 02</span>
+          </div>
+        </div>
+
+        <p class="schedule-disclaimer">
+          All dates, timings, sessions and venue details are illustrative demo content.
+        </p>
+      </section>
+      <section class="resources-page" id="resources" hidden>
+        <div class="resources-header">
+          <span class="eyebrow">PREPARE WITH PURPOSE</span>
+          <h1>Delegate Resources</h1>
+          <p>
+            Everything you need to research, prepare and participate
+            confidently at AURELIS MUN 2027.
+          </p>
+        </div>
+
+        <div class="resources-notice">
+          <span>ⓘ</span>
+          <p>
+            Demo Library — These are illustrative resources.
+            Official conference documents will be added later.
+          </p>
+        </div>
+
+        <div class="resources-grid">
+          <article class="resource-card">
+            <div class="resource-icon">📘</div>
+            <span class="resource-type">ESSENTIAL GUIDE</span>
+            <h3>Delegate Handbook</h3>
+            <p>An introduction to the conference, delegate responsibilities and preparation.</p>
+            <button class="resource-button" data-resource="handbook">Read Guide ↗</button>
+          </article>
+
+          <article class="resource-card">
+            <div class="resource-icon">⚖️</div>
+            <span class="resource-type">PROCEDURE</span>
+            <h3>Rules of Procedure</h3>
+            <p>Understand motions, points, voting procedures and committee debate.</p>
+            <button class="resource-button" data-resource="rules">Read Guide ↗</button>
+          </article>
+
+          <article class="resource-card">
+            <div class="resource-icon">📄</div>
+            <span class="resource-type">DOCUMENTATION</span>
+            <h3>Position Paper Guidelines</h3>
+            <p>Learn how to structure and present a strong position paper.</p>
+            <button class="resource-button" data-resource="position-paper">Read Guide ↗</button>
+          </article>
+
+          <article class="resource-card">
+            <div class="resource-icon">🔍</div>
+            <span class="resource-type">RESEARCH</span>
+            <h3>Research Guide</h3>
+            <p>Research your country's policies, committee agenda and possible solutions.</p>
+            <button class="resource-button" data-resource="research">Read Guide ↗</button>
+          </article>
+
+          <article class="resource-card">
+            <div class="resource-icon">📝</div>
+            <span class="resource-type">SAMPLE DOCUMENT</span>
+            <h3>Sample Position Paper</h3>
+            <p>Explore an illustrative position paper to understand its format.</p>
+            <button class="resource-button" data-resource="sample-paper">Read Guide ↗</button>
+          </article>
+
+          <article class="resource-card">
+            <div class="resource-icon">🎤</div>
+            <span class="resource-type">PUBLIC SPEAKING</span>
+            <h3>Speech Preparation Guide</h3>
+            <p>Prepare opening speeches, moderated caucus statements and arguments.</p>
+            <button class="resource-button" data-resource="speech">Read Guide ↗</button>
+          </article>
+        </div>
+      </section>
+      <section class="announcements-page" id="announcements" hidden>
+        <div class="announcements-header">
+          <span class="eyebrow">SECRETARIAT UPDATES</span>
+          <h1>Announcements</h1>
+          <p>Stay informed. Stay prepared. Everything important, in one place.</p>
+        </div>
+
+        <div class="announcement-highlight">
+          <span class="announcement-label">IMPORTANT NOTICE</span>
+          <h2>Welcome to AURELIS MUN 2027</h2>
+          <p>
+            This is a demonstration announcement board.
+            All conference updates shown here are illustrative placeholders.
+          </p>
+        </div>
+
+        <div class="announcement-section-heading">
+          <h2>Latest Updates</h2>
+          <span>LIVE FEED</span>
+        </div>
+
+        <div class="announcement-list">
+          <article class="announcement-card">
+            <div class="announcement-date">
+              <strong>01</strong>
+              <span>AUG</span>
+            </div>
+            <div class="announcement-content">
+              <span class="announcement-category">SECRETARIAT</span>
+              <h3>Delegate Registration Information</h3>
+              <p>Illustrative information about delegate registration and participation.</p>
+              <span class="announcement-time">Illustrative update · 2027</span>
+            </div>
+          </article>
+
+          <article class="announcement-card">
+            <div class="announcement-date">
+              <strong>05</strong>
+              <span>AUG</span>
+            </div>
+            <div class="announcement-content">
+              <span class="announcement-category">ACADEMICS</span>
+              <h3>Committee Background Guides</h3>
+              <p>Illustrative update regarding the availability of committee research material.</p>
+              <span class="announcement-time">Illustrative update · 2027</span>
+            </div>
+          </article>
+
+          <article class="announcement-card">
+            <div class="announcement-date">
+              <strong>10</strong>
+              <span>AUG</span>
+            </div>
+            <div class="announcement-content">
+              <span class="announcement-category">GENERAL</span>
+              <h3>Conference Preparation Reminder</h3>
+              <p>Delegates should review their committee agendas and prepare their research.</p>
+              <span class="announcement-time">Illustrative update · 2027</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- DELEGATE PROFILE -->
+      <section class="profile-page" id="profile" hidden>
+
+        <div class="profile-header">
+          <span class="eyebrow">YOUR DELEGATE SPACE</span>
+          <h1>Delegate Profile</h1>
+          <p>Your conference identity and preparation overview.</p>
+        </div>
+
+        <div class="profile-layout">
+
+          <div class="profile-main-card">
+            <div class="profile-avatar">D</div>
+
+            <span class="profile-status">DELEGATE PROFILE</span>
+
+            <h2>Delegate Name</h2>
+            <p class="profile-country">Country / Delegation</p>
+
+            <div class="profile-divider"></div>
+
+            <div class="profile-details">
+              <div>
+                <span>COMMITTEE</span>
+                <strong>UN Security Council</strong>
+              </div>
+
+              <div>
+                <span>PORTFOLIO</span>
+                <strong>To be assigned</strong>
+              </div>
+
+              <div>
+                <span>CONFERENCE</span>
+                <strong>AURELIS MUN 2027</strong>
+              </div>
+            </div>
+
+            <p class="profile-demo-note">
+              Profile loaded from your conference account.
+            </p>
+          </div>
+
+          <div class="profile-progress-card">
+            <span class="eyebrow">YOUR PREPARATION</span>
+            <h2>Delegate Checklist</h2>
+
+            <div class="profile-progress">
+              <div class="profile-progress-fill" id="profileProgressFill"></div>
+            </div>
+
+            <p id="profileProgressText">0 of 4 tasks completed</p>
+
+            <div class="profile-checklist">
+              <label>
+                <input type="checkbox" class="profile-task">
+                Research your assigned country
+              </label>
+
+              <label>
+                <input type="checkbox" class="profile-task">
+                Read the committee background guide
+              </label>
+
+              <label>
+                <input type="checkbox" class="profile-task">
+                Prepare your position paper
+              </label>
+
+              <label>
+                <input type="checkbox" class="profile-task">
+                Prepare your opening speech
+              </label>
+            </div>
+          </div>
+
+        </div>
+
+      </section>
+    </main>
+  </div>
+
+ <nav class="mobile-nav">
+    <button class="active" data-page="home"><span>⌂</span>Home</button>
+    <button data-page="committees"><span>▤</span>Committees</button>
+    <button data-page="schedule"><span>◷</span>Schedule</button>
+    <button data-page="resources"><span>▧</span>Resources</button>
+    <button data-page="announcements"><span>◇</span>Updates</button>
+    <button data-page="profile"><span>♙</span>Profile</button>
+</nav>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.local.js" defer></script>
+<script src="supabase-config.js" defer></script>
+<script src="delegate-hub.js" defer></script>
+</body>
+</html>

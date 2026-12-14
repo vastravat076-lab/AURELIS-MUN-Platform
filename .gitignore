@@ -1,0 +1,27 @@
+*
+!Downloads/
+!Downloads/AURELIS-Delegate-Hub/
+!Downloads/AURELIS-Delegate-Hub/**
+!AndroidStudioProjects/
+!AndroidStudioProjects/AURELIS/
+!AndroidStudioProjects/AURELIS/**
+!README.md
+!.gitignore
+
+# Secrets and local machine configuration
+*.env
+*.env.*
+*.key
+*.pem
+*.keystore
+*.jks
+local.properties
+supabase-config.local.js
+
+# Build outputs
+**/build/
+**/.gradle/
+**/.idea/
+**/.kotlin/
+**/captures/
+*.log

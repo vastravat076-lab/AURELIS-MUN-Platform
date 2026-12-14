@@ -1,0 +1,10 @@
+// ===== AURELIS SUPABASE LOCAL CONFIGURATION (EXAMPLE) =====
+// Copy this file to supabase-config.local.js and fill in your values.
+// This file is gitignored and must NOT be committed to version control.
+
+// Supabase project URL (same for all environments)
+window.__AURELIS_SUPABASE_URL = "https://gnspvljvqvrbiadlsqsx.supabase.co";
+
+// Supabase publishable (anon) key — obtain from your Supabase project dashboard.
+// This key is safe to expose in client-side code but should be environment-specific.
+window.__AURELIS_SUPABASE_PUBLISHABLE_KEY = "sb_publishable_YOUR_PUBLISHABLE_KEY_HERE";

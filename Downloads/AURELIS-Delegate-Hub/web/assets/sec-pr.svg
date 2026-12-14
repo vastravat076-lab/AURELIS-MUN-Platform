@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 680" role="img" aria-label="Illustrative placeholder portrait for USG Public Relations">
+  <defs>
+    <radialGradient id="bg-pr" cx="50%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#243E5C" />
+      <stop offset="100%" stop-color="#101F35" />
+    </radialGradient>
+  </defs>
+  <rect width="600" height="680" fill="url(#bg-pr)" />
+  <rect x="28" y="28" width="544" height="624" fill="none" stroke="#C5A66A" stroke-opacity="0.32" stroke-width="1.5" />
+  <circle cx="300" cy="245" r="74" fill="none" stroke="#C5A66A" stroke-opacity="0.45" stroke-width="1.5" />
+  <circle cx="300" cy="245" r="58" fill="#172B45" stroke="#C5A66A" stroke-width="1.5" />
+  <text x="300" y="264" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="600" letter-spacing="4" fill="#C5A66A">KM</text>
+  <path d="M168 548C178 446 232 396 300 396C368 396 422 446 432 548" fill="#172B45" stroke="#C5A66A" stroke-opacity="0.55" stroke-width="1.5" />
+  <line x1="210" y1="590" x2="390" y2="590" stroke="#C5A66A" stroke-opacity="0.5" stroke-width="1" />
+  <text x="300" y="616" text-anchor="middle" font-family="sans-serif" font-size="14" letter-spacing="3.5" fill="#C5A66A">ILLUSTRATIVE PLACEHOLDER</text>
+</svg>

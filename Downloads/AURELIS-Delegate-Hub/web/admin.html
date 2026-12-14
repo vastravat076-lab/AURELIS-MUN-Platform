@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#101f35">
+    <title>AURELIS | Admin Dashboard</title>
+    <link rel="stylesheet" href="login.css">
+    <style>
+        .admin-card {
+            text-align: center;
+        }
+
+        .admin-card h1 {
+            font-family: Georgia, serif;
+            color: #f5f0e5;
+        }
+
+        .admin-card p {
+            margin-top: 16px;
+            color: #c2c9d2;
+            line-height: 1.7;
+        }
+
+        .admin-card button {
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+    <main class="login-container">
+        <section class="login-card admin-card">
+            <div class="brand-mark">A</div>
+
+            <p class="eyebrow">AURELIS MUN 2027</p>
+            <h1>Admin Dashboard</h1>
+
+            <p>
+                Welcome to the AURELIS administration workspace.
+            </p>
+
+            <p id="adminStatus">Verifying administrator access...</p>
+
+            <button id="logoutButton" disabled>Sign Out</button>
+        </section>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="supabase-config.local.js" defer></script>
+    <script src="supabase-config.js" defer></script>
+
+    <script>
+        async function verifyAdmin() {
+            const status = document.getElementById("adminStatus");
+            const logoutButton = document.getElementById("logoutButton");
+
+            const { data: sessionData } =
+                await window.supabaseClient.auth.getSession();
+
+            if (!sessionData.session) {
+                window.location.href = "login.html";
+                return;
+            }
+
+            const { data: role, error } =
+                await window.supabaseClient.rpc("current_user_role");
+
+            if (error || role !== "admin") {
+                await window.supabaseClient.auth.signOut();
+                window.location.href = "login.html";
+                return;
+            }
+
+            status.textContent = "Administrator access verified.";
+            logoutButton.disabled = false;
+
+            logoutButton.addEventListener("click", async () => {
+                await window.supabaseClient.auth.signOut();
+                window.location.href = "login.html";
+            });
+        }
+
+        window.addEventListener("DOMContentLoaded", verifyAdmin);
+    </script>
+</body>
+</html>
