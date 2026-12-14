@@ -116,9 +116,8 @@
       font-size: clamp(17px, 2vw, 20px);
     }
     .hero-actions {
-      display: flex;
-      flex-direction: row;
-      flex-wrap: nowrap;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 14px;
       margin-top: 34px;
     }
@@ -141,8 +140,14 @@
     .button-primary { background: var(--gold); color: var(--navy); }
     .button-secondary { background: transparent; color: var(--gold-light); }
     .button-secondary:hover { background: rgba(197,166,106,.1); }
+    .button-delegate {
+      background: linear-gradient(135deg, var(--gold-light), var(--gold));
+      color: var(--navy);
+      border: 2px solid var(--gold-light);
+      box-shadow: 0 10px 28px rgba(197,166,106,.22);
+    }
     .hero-action {
-      min-width: 238px;
+      min-width: 0;
       min-height: 58px;
       font-size: 14px;
       white-space: nowrap;
@@ -301,8 +306,8 @@
       .tech-grid { grid-template-columns: 1fr 1fr; }
       .preview-frame { height: 620px; }
       .footer-inner { display: block; }
-      .hero-actions { flex-wrap: wrap; }
-      .hero-action { min-width: 0; flex: 1 1 240px; }
+      .hero-actions { grid-template-columns: 1fr; }
+      .hero-action { min-width: 0; }
     }
 
     @media (max-width: 520px) {
@@ -343,6 +348,7 @@
           <div class="hero-actions">
             <a class="button button-primary hero-action" href="https://vastravat076-lab.github.io/AURELIS-MUN-Platform/Downloads/AURELIS-Delegate-Hub/web/index.html" target="_blank" rel="noopener">OPEN LIVE WEBSITE</a>
             <a class="button button-secondary hero-action" href="https://github.com/vastravat076-lab/AURELIS-MUN-Platform/releases/latest/download/AURELIS-MUN-2027-v1.0.apk" download>DOWNLOAD ANDROID APP</a>
+            <a class="button button-delegate hero-action" href="https://vastravat076-lab.github.io/AURELIS-MUN-Platform/Downloads/AURELIS-Delegate-Hub/web/index.html" target="_blank" rel="noopener">OPEN DELEGATE HUB</a>
           </div>
         </div>
         <aside class="hero-card" aria-label="Project overview">

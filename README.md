@@ -11,6 +11,10 @@ static website, native Android app, and shared Supabase backend.
   <a href="https://github.com/vastravat076-lab/AURELIS-MUN-Platform/releases/latest/download/AURELIS-MUN-2027-v1.0.apk">
     <img src="https://img.shields.io/badge/%F0%9F%93%B1_DOWNLOAD_ANDROID_APK-C5A66A?style=for-the-badge&labelColor=101F35&color=C5A66A" alt="Download Android APK">
   </a>
+  &nbsp;&nbsp;
+  <a href="https://vastravat076-lab.github.io/AURELIS-MUN-Platform/Downloads/AURELIS-Delegate-Hub/web/index.html">
+    <img src="https://img.shields.io/badge/OPEN_DELEGATE_HUB-C5A66A?style=for-the-badge&labelColor=101F35&color=C5A66A" alt="Open Delegate Hub">
+  </a>
 </p>
 
 ## LIVE WEBSITE PREVIEW
