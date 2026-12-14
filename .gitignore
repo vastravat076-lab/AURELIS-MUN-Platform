@@ -8,6 +8,8 @@
 !README.md
 !index.html
 !.nojekyll
+!docs/
+!docs/aurelis-showcase-preview.png
 !.gitignore
 
 # Secrets and local machine configuration

@@ -3,6 +3,45 @@
 AURELIS MUN 2027 is a Model United Nations management platform with a
 static website, native Android app, and shared Supabase backend.
 
+<p align="center">
+  <a href="https://vastravat076-lab.github.io/AURELIS-MUN-Platform/">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_OPEN_LIVE_WEBSITE-101F35?style=for-the-badge&labelColor=C5A66A&color=101F35" alt="Open Live Website">
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://github.com/vastravat076-lab/AURELIS-MUN-Platform/releases/latest/download/AURELIS-MUN-2027-v1.0.apk">
+    <img src="https://img.shields.io/badge/%F0%9F%93%B1_DOWNLOAD_ANDROID_APK-C5A66A?style=for-the-badge&labelColor=101F35&color=C5A66A" alt="Download Android APK">
+  </a>
+</p>
+
+## LIVE WEBSITE PREVIEW
+
+<p align="center">
+  <a href="https://vastravat076-lab.github.io/AURELIS-MUN-Platform/">
+    <img src="docs/aurelis-showcase-preview.png" alt="AURELIS MUN 2027 live website preview" width="900">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://vastravat076-lab.github.io/AURELIS-MUN-Platform/">Open the live AURELIS website →</a>
+</p>
+
+## ANDROID APP DOWNLOAD
+
+Download the latest working Android APK from the GitHub release:
+
+<p align="center">
+  <a href="https://github.com/vastravat076-lab/AURELIS-MUN-Platform/releases/latest/download/AURELIS-MUN-2027-v1.0.apk">
+    <img src="https://img.shields.io/badge/%F0%9F%93%B1_DOWNLOAD_ANDROID_APK-C5A66A?style=for-the-badge&labelColor=101F35&color=C5A66A" alt="Download Android APK">
+  </a>
+</p>
+
+### Android installation
+
+1. Download `AURELIS-MUN-2027-v1.0.apk` on your Android phone.
+2. Open the downloaded APK from your browser or file manager.
+3. If Android asks, allow **Install unknown apps** for that browser or file manager.
+4. Confirm the installation and open AURELIS MUN 2027.
+
 ## Repository layout
 
 - `Downloads/AURELIS-Delegate-Hub/` — website, Supabase migrations, and Edge Functions
