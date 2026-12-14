@@ -6,6 +6,8 @@
 !AndroidStudioProjects/AURELIS/
 !AndroidStudioProjects/AURELIS/**
 !README.md
+!index.html
+!.nojekyll
 !.gitignore
 
 # Secrets and local machine configuration
